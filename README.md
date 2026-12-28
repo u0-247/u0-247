@@ -1,2 +1,2 @@
 ![profile](profile.svg)
-![construction](construction.svg)
+![about](about.svg)
